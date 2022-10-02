@@ -15,3 +15,14 @@ To push a single library to Clojars
 `clojure -T:build install-lib :artifact-id <artifact-id> :publish true`
 
 eg: `clojure -T:build install-lib :artifact-id :kit-generator :publish true`
+
+Using `bb` tasks:
+
+```
+$ bb tasks
+$ bb publish-local [lib]
+$ bb publish [lib]
+$ bb publish-all-local
+$ bb antq
+$ bb sync-deps
+```
