@@ -2,6 +2,10 @@
 
 Minimum Clojure CLI version: 1.10.3.933
 
+To sync dependencies
+
+`bb sync-deps`
+
 To install the libraries locally
 
 `clojure -T:build install-libs`
