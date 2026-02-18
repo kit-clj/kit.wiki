@@ -6,6 +6,10 @@ To sync dependencies
 
 `bb sync-deps`
 
+To build and install libraries locally
+
+`clojure -T:build all`
+
 To install the libraries locally
 
 `clojure -T:build install-libs`
